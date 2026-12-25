@@ -1,13 +1,12 @@
 # Security Best Practices, Inc. Website
 
-Source for [www.securitybestpractices.com](https://www.securitybestpractices.com). The site is built with [Eleventy](https://www.11ty.dev/) and hosted on Firebase Hosting (project `sbp-web`).
+Source for [www.securitybestpractices.com](https://www.securitybestpractices.com). The site is built with [Eleventy](https://www.11ty.dev/) and hosted on Cloudflare Pages.
 
 ## How it deploys
 
-- **Pull request:** GitHub Actions builds the site and posts a temporary Firebase preview URL on the PR.
-- **Merge to `main`:** GitHub Actions builds and deploys to the live site.
+Cloudflare Pages is connected to this repo and builds the site itself. Merging to `main` deploys to the live site. There is no GitHub Actions deploy step.
 
-No manual `firebase deploy` is needed.
+`firebase.json` and `.firebaserc` are left over from the old Firebase Hosting setup and are no longer used.
 
 ## Local development
 
